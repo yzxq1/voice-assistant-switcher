@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI 语音切换</string>
+    <string name="tile_label">AI 语音切换</string>
+    <string name="bridge_label">超级小爱 (电源键桥接)</string>
+    <string name="sc_gemini_short">切换 Gemini</string>
+    <string name="sc_gemini_long">长按电源键 → Google Gemini</string>
+    <string name="sc_chatgpt_short">切换 ChatGPT</string>
+    <string name="sc_chatgpt_long">长按电源键 → ChatGPT 语音</string>
+    <string name="sc_xiaoai_short">切换 超级小爱</string>
+    <string name="sc_xiaoai_long">长按电源键 → 超级小爱</string>
+</resources>

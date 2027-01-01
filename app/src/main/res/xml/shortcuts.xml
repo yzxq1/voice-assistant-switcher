@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="switch_chatgpt"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_mic"
+        android:shortcutShortLabel="@string/sc_chatgpt_short"
+        android:shortcutLongLabel="@string/sc_chatgpt_long">
+        <intent
+            android:action="com.antigravity.voiceswitcher.QUICK_SWITCH"
+            android:targetPackage="com.antigravity.voiceswitcher"
+            android:targetClass="com.antigravity.voiceswitcher.QuickSwitchActivity">
+            <extra android:name="target_pkg" android:value="com.openai.chatgpt" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="switch_gemini"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_mic"
+        android:shortcutShortLabel="@string/sc_gemini_short"
+        android:shortcutLongLabel="@string/sc_gemini_long">
+        <intent
+            android:action="com.antigravity.voiceswitcher.QUICK_SWITCH"
+            android:targetPackage="com.antigravity.voiceswitcher"
+            android:targetClass="com.antigravity.voiceswitcher.QuickSwitchActivity">
+            <extra android:name="target_pkg" android:value="com.google.android.googlequicksearchbox" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="switch_xiaoai"
+        android:enabled="true"
+        android:icon="@drawable/ic_tile_mic"
+        android:shortcutShortLabel="@string/sc_xiaoai_short"
+        android:shortcutLongLabel="@string/sc_xiaoai_long">
+        <intent
+            android:action="com.antigravity.voiceswitcher.QUICK_SWITCH"
+            android:targetPackage="com.antigravity.voiceswitcher"
+            android:targetClass="com.antigravity.voiceswitcher.QuickSwitchActivity">
+            <extra android:name="target_pkg" android:value="com.miui.voiceassist" />
+        </intent>
+    </shortcut>
+</shortcuts>
